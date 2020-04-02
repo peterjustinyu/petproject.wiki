@@ -1,5 +1,7 @@
 ## Welcome to PJY's 1st GitHub Profile
 
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fmedia-exp1.licdn.com%2Fdms%2Fimage%2FC5103AQHAYYV6tAvTTw%2Fprofile-displayphoto-shrink_200_200%2F0%3Fe%3D1586995200%26v%3Dbeta%26t%3DeF8_KjrbUuJNjCI5iPU_wCmjqJghWI_ZPgxVMc4faOo&imgrefurl=https%3A%2F%2Fsg.linkedin.com%2Fin%2Fpeterjustinyu&tbnid=FtyuA9x9vIDZIM&vet=12ahUKEwjioOyOocnoAhWP-DgGHatfDbQQMygDegUIARDUAQ..i&docid=BAR-TDcVkw7fUM&w=200&h=200&q=peterjustinyu&ved=2ahUKEwjioOyOocnoAhWP-DgGHatfDbQQMygDegUIARDUAQ)
+
 Short bio: Co-Founder of Bebop Asia | 15 years of experience in PR | Getting clients published on The WSJ, TechCrunch, & Bloomberg.
 
 Strengths: Specialises in creating meaningful and long-lasting conversations about gamechanging
@@ -14,6 +16,7 @@ Key interests in life
 - My daughter, Sophie
 
 ## Football
+![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1225681489544667136%2FuhXbzNkl_400x400.jpg&imgrefurl=https%3A%2F%2Ftwitter.com%2FManUtd%2Fstatus%2F1244871799243862016&tbnid=Mb4XvlyFjM_3SM&vet=12ahUKEwiQwYScocnoAhX36jgGHVhVA3oQMygEegUIARCgAg..i&docid=Pw61BZ9GKsA-jM&w=400&h=400&q=manchester%20united&ved=2ahUKEwiQwYScocnoAhX36jgGHVhVA3oQMygEegUIARCgAg)
 **Manchester United Football Club**
 "Youth, Courage, Greatness" 
 _Since '95_
